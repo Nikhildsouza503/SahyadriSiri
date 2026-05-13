@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Water Quality Report"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Clarity -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Clarity (1-5)" />
+
+        <SeekBar
+            android:id="@+id/seekClarity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="4" />
+
+        <!-- Flow -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Water Flow"
+            android:layout_marginTop="12dp" />
+
+        <Switch
+            android:id="@+id/switchFlow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textOn="High"
+            android:textOff="Low" />
+
+        <!-- Smell -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Smell"
+            android:layout_marginTop="12dp" />
+
+        <Spinner
+            android:id="@+id/spinnerSmell"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Pollution -->
+        <CheckBox
+            android:id="@+id/checkPollution"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pollution present"
+            android:layout_marginTop="12dp" />
+
+        <!-- Submit Button -->
+        <Button
+            android:id="@+id/btnSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Submit Water Report"
+            android:layout_marginTop="16dp" />
+
+        <!-- View Reports Button -->
+        <Button
+            android:id="@+id/btnViewReports"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View All Reports"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+</ScrollView>
